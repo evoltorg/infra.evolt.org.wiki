@@ -6,5 +6,7 @@ The custom filter for `mailman` is in `cerf:/etc/fail2ban/filters.d/mailman.conf
 
 If you need to unban an IP, run the command `fail2ban-client set JAILNAME unbanip IPADDRESS`, e.g.
 
-```sudo fail2ban-client set ssh unbanip 192.168.95.151
-sudo fail2ban-client set mailman unbanup 172.17.169.205```
+```
+sudo fail2ban-client set ssh unbanip 192.168.95.151
+sudo fail2ban-client set mailman unbanup 172.17.169.205
+```
