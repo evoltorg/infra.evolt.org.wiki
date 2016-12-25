@@ -1,0 +1,1 @@
+`etckeeper` is installed on `cerf` and `postel` to track changes to `/etc` using `git`.  It runs automatically during package updates (i.e. `apt-get upgrade`) and every day via `cron.daily` to capture manual changes.  The repository is in `/etc/.git`.
