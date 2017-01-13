@@ -13,21 +13,21 @@ Billing:
 `tron` is the last of the previous generation of **evolt.org** infrastructure.  It is a dedicated server hosted at SoftLayer (née ThePlanet) in Dallas, TX, USA.
 
 Roles:
-* Primary DNS nameserver (to be deprecated)
-* Secondary DNS nameserver (to be deprecated)
-* Mailing Lists (`css-discuss.org`)
+* ~~Primary DNS nameserver~~ (deprecated)
+* ~~Secondary DNS nameserver~~ (deprecated)
+* ~~Mailing Lists (`css-discuss.org`)~~ (deprecated)
 
 Billing:
 * `treasurer`
 
 ## `cerf`
 
-`cerf` is the primary server in the current generation of **evolt.org** infrastructure.  It is a virtual machine hosted at Digital Ocean (in evolt's account), in their `nyc1` (New York, NY, USA) region.
+`cerf` is the primary server in the current generation of **evolt.org** infrastructure.  It is a virtual machine hosted at Digital Ocean (in evolt's account), in their `nyc1` (New York, NY, USA) region.  All other servers relay outgoing mail via `cerf`.
 
 Roles:
-* Secondary DNS nameserver (to be assumed)
+* Secondary DNS nameserver
 * Mailing Lists (`evolt.org`)
-* E-mail (`evolt.org`, `lists.evolt.org`)
+* E-mail (`evolt.org`, `mail.evolt.org`, `lists.evolt.org`)
 * Web Hosting (`leo`, `deo`)
 
 Billing:
@@ -38,7 +38,7 @@ Billing:
 `postel` is the primary DNS nameserver in the current generation of **evolt.org** infrastructure.  It is a virtual machine hosted at Digital Ocean (in evolt's account), in their `sgp1` (Singapore) region.
 
 Roles: 
-* Primary DNS nameserver (to be assumed)
+* Primary DNS nameserver
 
 Billing:
 * `neuro`
